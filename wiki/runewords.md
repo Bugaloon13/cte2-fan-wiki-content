@@ -1,37 +1,13 @@
----
-title: Runewords
-description: An introduction to Runed items, runes, runewords, rerolling and rune sources.
----
+1. A runed item is an item of special runed rarity, it has a yellow border, only base stats and implicit stats and 2-6 unlocked rune sockets(maximum amount is always 6, just some of them can be locked), to unlock locked sockets use orb of digging.
 
-# Runewords
+2.A rune is a type of currency that can be put into non-unique items with free sockets, an item can have as many runes as it has sockets but each rune has to be different.
+Each rune when applied adds stats  from a range to the item, if you rolled low and want to reroll use rune extractor and put the rune in again, each use of rune extractor takes 1 potential from the item.
 
-This guide covers the basics of Runed items, individual runes and runewords: how they work, how to reroll them, and where to get runes.
 
-## General information
+3.A runeword is a specific sequence of runes applied in order, a runeword can be formed only in runed items and gives powerful stats rolled from a range(just like runes) and just like runes if you got a low roll you can extract the last rune of the sequence and put it in again to roll again. One item can have only 1 runeword even if it has space for multiple.
+You can view runewords in library or you can press U while hovering over an item and look for all applicable runewords in the runewrord tab at the top
 
-### 1. Runed items
 
-A **Runed item** is an item with the special **Runed** rarity and a yellow border. It has only its base stats and implicit stats, plus 2–6 rune sockets. The maximum number of sockets is always six, but some of them can be locked.
-
-Use an **Orb of Digging** to unlock locked sockets.
-
-### 2. Runes
-
-A **rune** is a type of currency that can be put into non-Unique items with free sockets. An item can hold as many runes as it has sockets, but every rune on that item must be different.
-
-Each rune adds stats rolled from a range. If you get a low roll and want to reroll it, use a **Rune Extractor** and put the rune in again. Each use of the Rune Extractor takes **1 Potential** from the item.
-
-### 3. Runewords
-
-A **runeword** is a specific sequence of runes applied in a particular order. Runewords can only be formed in Runed items and provide powerful stats rolled from a range, just like individual runes.
-
-If you get a low roll, you can extract the last rune in the sequence and put it in again to reroll the runeword. An item can have only **one runeword**, even if it has enough sockets for multiple ones.
-
-You can view runewords in the Library. You can also hover over an item, press **U**, and check the **Runeword** tab at the top to see all runewords that can be applied to that item.
-
-## Getting runes
-
-There are two types of runes: **Normal Runes** and **Dimension Runes**.
-
-- **Normal Runes** can drop anywhere, but their availability is gated by level. Some can drop from level 1, while others are locked until level 35 or even level 50. Hold **Shift** to see the level information.
-- **Dimension Runes** drop from specific bosses listed in one of the Act 1 quests.
+4. Getting runes: there is 2 types of runes - normal runes and dimension runes. 
+Normal runes can drop from anywhere and their drop availability is gated by level(some drop from level one others cna be locked untlill 35 or even 50), you can see the level info while holding shift
+Dimension runes drop from specific bosses listed in one of the act 1 quests
