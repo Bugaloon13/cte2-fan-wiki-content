@@ -1,81 +1,100 @@
----
-title: Magic and Item Find
-description: How Magic Find and Increased Item Find work, where to get them, and how to prioritize their sources.
----
+This post describes 2 very important stats and how to get them(most sources): magic find and (increased) item find which i may occasionally call mf and if respectively
+As usual feel free to ask any questions, leave corrections or suggestions in this thread
 
-# Magic and Item Find
+**General info:**
 
-This guide covers two very important stats—Magic Find and Increased Item Find—and most of their sources. I may occasionally shorten them to **MF** and **IF**, respectively.
+**Magic find** - min 0% max 150% . Increases the rarity of gear you get, including runed and unique items
 
-As usual, feel free to ask questions, leave corrections or suggestions in the thread.
+**Item find**(or as it is now called increased item find) - min 0% max unlimited. Increases the quantity of loot you get, works as a multiplier so 50% if is 1.5 times more loot
 
-## General information
+Because both stats get you better loot overall, the earlier you get them the more you'll get from them, resulting in a snowball effect where getting more mf/if leads to you getting even more items that grant you mf/if. 
 
-- **Magic Find (MF)** — Minimum 0%, maximum 150%. It increases the rarity of the gear you find, including Runed and Unique items.
-- **Item Find (IF)**, now called **Increased Item Find** — Minimum 0%, with no maximum. It increases the quantity of loot you get and works as a multiplier: **50% IF means 1.5 times more loot**.
+It is advised to prioritize getting as much of both as early as you can because of said snowball effect.
 
-Both stats improve your loot overall. The earlier you get them, the more you can benefit from them, creating a snowball effect: more MF and IF lead to more items, which can in turn give you even more MF and IF.
 
-For that reason, it is advised to prioritize getting as much of both as you can, as early as possible.
+Magic find is overall much easier to get than item find and its not hard to hit the 150% cap.
+Item find is much harder to get, but it isn't necessarily better. 
+Because they work separately having both at the same time greatly increases the effectiveness of both, so when item find sources are treated as more valuable it does not mean one should not get magic find. You should get as close to 150% mf cap and then get every single drop of item find you can to get the most out of both.
 
-Magic Find is generally much easier to obtain than Item Find, and reaching the 150% cap is not difficult. Item Find is much harder to get, but it is not necessarily better.
 
-Because the two stats work separately, having both at the same time greatly increases the effectiveness of each. Treating Item Find sources as more valuable does not mean you should ignore Magic Find. Get as close to the 150% MF cap as you can, then get every point of Item Find available to make the most of both.
 
-## Sources
 
-The sources below are ranked roughly from easiest to obtain and most useful to harder or less reliable ones. Many of the placements are interchangeable.
+**Sources**: Here are most sources ranked in descending order starting from easiest to get and most useful(a lot of the placements are intrechangeable)
 
-### Magic Find sources
 
-1. **Jewelry** — Your main and most prominent source of Magic Find. It has three parts: Topazes, affixes and implicits, and corruptions.
+**Magic find sources**
 
-   - **Topazes** can be socketed into jewelry and give 7–14% Magic Find each, depending on gem tier. Topazes can be stacked, so every jewelry socket should be treated as very valuable for the MF it provides.
-   - **Jewelry affixes and implicits** can provide Magic Find. A ring or necklace can have an MF implicit, an MF prefix and an MF suffix at the same time, giving a very large amount of MF.
-   - There is also a **+15% Magic Find ring corruption affix**. It is more of a nice bonus, because it is hard to get reliably.
+1.**Jewelry** is the most prominent source of magic find and your main one, it consists of 3 parts - topazes, affixes+implicits and corrupts
 
-2. **Wealth runeword** — The Wealth runeword for pants is made with **Oru + Toq + Fey** and requires level 50 because of the Oru rune. It gives **10–15% Item Find** and **15–20% Magic Find**. Remember to reroll it until you get close to a maximum roll.
+**--**topazes can be socketed into jewelry and give 7-14% magic find each depending on the gem tier. Topazes can be stacked and each jewelry socket should be treated as very valuable for the amount of magic find it provides.
+           
+**--**jewelry affixes and implicit include an implicit a suffix and a prefix, meaning a ring or necklace can have a +mf implicit, +mf prefix and +mf suffix simultaneously, giving insane amounts of mf
+ 
+ **--**there is also a +15% magic find ring corruption affix but its more of a nice bonus because its hard to get reliably 
 
-3. **Sid rune** — Sid is a Dimension Rune that can be farmed from Wardens once you are strong enough. It gives **6–10% Magic Find**. You can slot one Sid into every Runed item, and into non-Runed items too if you do not need their sockets for something else. Remember to reroll the rune to get close to a maximum roll.
 
-4. **Jewel corruption** — There is one jewel corruption affix that gives **2–10% Magic Find** and **1–5% Item Find**, depending on rarity. Since you can have up to eight jewels, you want as many of these as possible. Corrupt jewels that already have good stats and hope for the best.
+2.**Wealth** runeword - wealth runeword for pants can be made with oru+toq+fey and is level 50 min because of oru rune.
+It gives 10-15% item find and 15-20% magic find. Don't forget to reroll the runeword until you get close to a max roll
 
-5. **Other sources** — Other runewords and Unique items can also provide varying amounts of Magic Find. This is unreliable because of the nature of Unique items and weapon runewords, so treat it more like a nice bonus when you get one.
 
-### Item Find sources
+3.**Sid** rune - sid rune is a dimension rune that can be easily farmed from wardens once you are strong enough.
+It gives 6-10% magic find and you can slot one of each into your every runed item, and if you don't need the sockets in non-runed items too. Don't forget to reroll the rune to get close to max roll.
 
-1. **Wealth runeword** — Already covered in the Magic Find sources. It is the easiest Item Find source you can get while also providing MF.
 
-2. **“Free” sources** — Some sources are not tied to your gear and are basically free:
+4.**Jewel corruption**  - there is a single jewel corruption affix that gives 2-10% magic find and 1-5% item find depending on the rarity, because you can have up to 8 jewels you want to get as many of those as possible, so corrupt jewels with already good stats and hope for the best
 
-   - The **Looting enchantment** gives 1% IF per level, for up to **+4% IF with Looting IV**.
-   - Any food with the **“Drop Rate I”** buff, such as Melon Juice or Kelp Shake, gives **4% Item Find**. This does not stack.
-   - **Item Find seafood** is crafted with the Cooking profession and gives up to **17% Item Find**, depending on rarity and level.
 
-3. **Codex** — A very common Codex gives **+10% IF**. Very rarely, some can have two of these.
+5.**Other sources** - other runewords and unique items also provide varying amounts of magic find but its unreliable because of the nature of unique items and weapon runewrods, treat it more like a nice bonus if you got one
 
-4. **Jewelry suffix** — There is one jewelry suffix that gives **+1–5% Item Find**, depending on rarity.
 
-5. **Jewel corruption** — Already covered in the Magic Find sources. Unlike Magic Find, this corruption is incredibly valuable for Item Find, so definitely use it if you get a few.
 
-6. **Necklace corruption** — There is a necklace corruption affix that gives **+10% Item Find**.
 
-7. **Azuna's Eternal Decree** — Unique items are normally considered unreliable, but Item Find is so hard to get that this incredibly rare ring should be considered. It only drops from Strongboxes and gives **10–15% Item Find** and **10–15% Magic Find**. You can have two of these if you are very lucky.
 
-## General strategy
+**Item find sources**
 
-Use Common or Uncommon jewelry, since it has two sockets for two Topazes. Do not salvage Common and Uncommon jewelry; instead, look for pieces with the most MF affixes.
+1.**Wealth** runeword - it was already described in the mf sources and its the easiest if source one can have while also getting mf
 
-Always wear Wealth pants when you can. Do not forget the free sources, farm plenty of Sid runes, and remember to use the Codex.
 
-## Advanced strategy
+2.**"Free" sources** - there are some sources that are not tied to your gear and are basically free:
+ Looting enchant gives 1% if per level so you can have +4% with looting 4
+Any food that has "drop rate I" buff, for example melon juice or kelp shake gives 4% item find and it does not stack
+Item find seafood - this is crafted with cooking profession and gives up to 17% item find depending on the rarity and level
 
-This is an advanced technique, but it is very good for getting amazing jewelry.
 
-The idea is to use **Perfected Orbs of the Aegis, Bulwark or Phantom** to turn Common gear into Mythic gear. Normally, Mythic gear has only one socket, while Common gear has two.
+3.**Codex** - there is a very common codex that gives +10% if, very rarely some can have 2 of those
 
-When you turn a Common item into a Mythic one, it keeps both sockets and gains Mythic affixes. This works especially well on Common jewelry, allowing you to get two-socket Mythic rings and necklaces.
 
-Jewelry made this way has room for two Topazes and can have many MF affixes, making it extremely good for reaching 150% MF.
+4.**Jewelry suffix** - there is a single +1-5%(depending on the rarity) item find jewelry suffix 
 
-**For an item to keep both sockets, the sockets must be empty and unlocked.**
+
+5.**Jewel corruption** - already described in the magic find sources, unlike magic find for item find this is incredibly valuable so if you got a few definitely use them
+
+
+6.**Necklace corruption** - there is a necklace corruption affix for +10% item find
+
+7. **Azuna's eternal decree** - normally unique items are considered unreliable but item find is so hard to get this incredibly rare ring only dropping from strongboxes should be considered. It gives 10-15% item find and 10-15% magic find and you can have 2 of those if you are very lucky
+
+
+
+
+
+
+**General strategy**
+Use common/uncommon jewelry as it has 2 sockets for 2 topazes. Don't salvage common and uncommon jewelry and look for the one with the most mf affixes. Always wear wealth pants if you can. Don't forget the free sources. Farm a bunch of sid runes. Don't forget the codex. 
+
+
+
+**Advanced strategy** - This is advanced but very good tech to get amazing jewelry
+
+The idea is that the items "Perfected orb of the aegis/bulwark/phantom" turn common gear into mythic, normally mythic gear has only 1 socket, but common gear has 2. 
+When you turn a common item into a mythic one it retais both sockets and get mythic affixes, this can be used most effectvely on common jewelry to get 2 socket mythic rings and necklaces.
+Jewelry made this way has places for 2 topazes and can have a lot of mf affixes as described earlier making it insanely good to hit 150% mf
+FOR AN ITEM TO KEEP BOTH SOCKETS THE SOCKETS HAVE TO BE EMPTY AND UNLOCKED
+
+
+
+
+
+
+
+
