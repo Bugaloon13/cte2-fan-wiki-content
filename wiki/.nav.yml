@@ -1,7 +1,8 @@
-# Only the four guides supplied by the site owner are published.
+# Navigation includes the landing page plus the four supplied guides.
 title: CTE2 Fan Wiki
 append_unmatched: false
 nav:
+  - Home: index.md
   - Glossary: glossary.md
   - Magic and Item Find: magic-and-item-find.md
   - Resistances: resistances.md
