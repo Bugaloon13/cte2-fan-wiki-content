@@ -4,8 +4,8 @@ description: ''
 ---
 
 Abbreviations and terms i use: 
-**mns** - mine and slash ,the main rpg mod, everything rpg related is from mns or its addons. 
-**The library** - either in-game library accessible from main hub or https://discord.com/channels/726729169999888495/1550009625292709918 , those have identical information but the second one has better search(both are fine in 99% of cases)
+**mns** - mine and slash, the main rpg mod, everything rpg related is from mns or it's addons. 
+**The library** - either in-game library accessible from main hub or [ryongen.github.io/cte2-library](https://ryongen.github.io/cte2-library) , those have identical information but the second one has better search(both are fine in 99% of cases)
 
 **Keywords**:
 
