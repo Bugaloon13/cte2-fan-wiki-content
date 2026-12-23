@@ -1,12 +1,8 @@
-# Hybrid navigation:
-# - keep the main sections and their order controlled by admins;
-# - append_unmatched automatically adds new Markdown pages/folders not listed below.
-# Add or reorder top-level sections here when the wiki grows.
+# Only the four guides supplied by the site owner are published.
 title: CTE2 Fan Wiki
-append_unmatched: true
+append_unmatched: false
 nav:
-  - index.md
-  - "Начало работы": getting-started
-  - "Minecraft Forge": forge
-  - "Fabric": fabric
-  - glossary.md
+  - Glossary: glossary.md
+  - Magic and Item Find: magic-and-item-find.md
+  - Resistances: resistances.md
+  - Runewords: runewords.md
