@@ -1,9 +1,13 @@
+---
+title: Glossary
+description: ''
+---
 
 Abbreviations and terms i use: 
 **mns** - mine and slash ,the main rpg mod, everything rpg related is from mns or its addons. 
 **The library** - either in-game library accessible from main hub or https://discord.com/channels/726729169999888495/1550009625292709918 , those have identical information but the second one has better search(both are fine in 99% of cases)
 
-Keywords:
+**Keywords**:
 
 **Threat generated** - makes mobs target you more, mostly for multiplayer or sommons
 
@@ -20,7 +24,7 @@ Keywords:
 **Magic find** - makes you find gear of higher rarity, doesn't affect currencies
 **Item find** - makes you find more mns loot overall, affects all drops
 
-**Affix** - gear modifier that affects its stats, affixes are divided into prefixes(before the name) and suffixes(after the name), an item can have multiple suffixes and prefixes but only one of each will be in its name, for example in "Berserker's greatsword of brutality" "Berserker's" is a prefix and "of brutality" is a suffix, here is a picture of the sword to see what those do - https://discord.com/channels/726729169999888495/1572032640125767750/1572046393642713090
+**Affix** - gear modifier that affects its stats, affixes are divided into prefixes(before the name) and suffixes(after the name), an item can have multiple suffixes and prefixes but only one of each will be in its name, for example in "Berserker's greatsword of brutality" "Berserker's" is a prefix and "of brutality" is a suffix
 
 **Leech** and **X on hit** - leech is a form of regaining resources like health energy and mana, x% (recourse name) leech means you regain x% of your damage as that resource, leech is not instantaneous and the accumulated amount is given to you every second. There is a leech cap of 5% maximum of that resource per second which can be increased by some effects. X on hit is the same as leech except it adds a flat amount, it goes towards the same leech cap and is basically flat leech
 
