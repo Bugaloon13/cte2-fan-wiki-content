@@ -1,13 +1,13 @@
 ---
 title: CTE2 Fan Wiki
-description: Guides and reference for the CTE2 mod.
+description: |-
+  A cte2 wiki project
+  This home page exists for no particular reason for now you can see the guides on the left anyways
 ---
-
-Welcome to the CTE2 Fan Wiki — a community reference for guides and useful game information.
 
 ## Browse the guides
 
-- [Glossary](glossary.md) — game terms and terminology.
-- [Magic and Item Find](magic-and-item-find.md) — magic find and item discovery.
-- [Resistances](resistances.md) — resistance sources and ways to improve them.
-- [Runewords](runewords.md) — runes, runed items, and runewords.
+- [Glossary](glossary.md) 
+- [Magic and Item Find](magic-and-item-find.md) 
+- [Resistances](resistances.md) 
+- [Runewords](runewords.md)
