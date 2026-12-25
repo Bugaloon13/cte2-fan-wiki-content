@@ -32,7 +32,7 @@ Because they work separately having both at the same time greatly increases the 
 
  \*\*--\*\*there is also a +15% magic find ring corruption affix but its more of a nice bonus because its hard to get reliably 
 
-2\.**[Wealth](https://ryongen.github.io/cte2-library/?v=2.1.4&g=runeword&id=wealth)**([https://ryongen.github.io/cte2-library/?v=2.1.4&g=runeword&id=wealth]) runeword - wealth runeword for pants can be made with oru+toq+fey and is level 50 min because of oru rune.
+2\.**[Wealth](https://ryongen.github.io/cte2-library/?v=2.1.4&g=runeword&id=wealth)** runeword - wealth runeword for pants can be made with oru+toq+fey and is level 50 min because of oru rune.
 It gives 10-15% item find and 15-20% magic find. Don't forget to reroll the runeword until you get close to a max roll
 
 3.**Sid** rune - sid rune is a dimension rune that can be easily farmed from wardens once you are strong enough.
