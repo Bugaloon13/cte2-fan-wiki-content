@@ -1,5 +1,5 @@
 ---
-title: ''
+title: magic and item find
 description: ''
 ---
 
